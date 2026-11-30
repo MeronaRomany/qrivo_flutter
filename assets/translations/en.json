@@ -1,0 +1,44 @@
+{
+  "create_qr": {
+    "app_bar_title": "QR Generator",
+    "headline": "Create Your QR Generator",
+    "subtitle": "Turn any text or link into a QR code in seconds",
+    "enter_content": "Enter Your Content",
+    "hint_text": "Type your text here...",
+    "hint_url": "Type your link here...",
+    "generate_button": "Generate QR code",
+    "type_text": "Text",
+    "type_url": "URL",
+    "errors": {
+      "empty": "Please enter some text",
+      "invalid_url": "Please enter a valid URL",
+      "invalid_text": "Please enter a valid text"
+    }
+  },
+  "display_qr": {
+    "app_bar_title": "Your QR Code",
+    "save_button": "Save QR Code",
+    "share_button": "Share QR Code"
+  },
+  "save_dialog": {
+    "title": "Save QR Code",
+    "hint": "Enter a title",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "history": {
+    "app_bar_title": "Save QR Code",
+    "search_hint": "Search...",
+    "empty": "No saved QR codes",
+    "no_results": "No results found",
+    "error_default": "Something went wrong"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theming": "Theme",
+    "choose_language": "Choose language",
+    "arabic": "العربية",
+    "english": "English"
+  }
+}

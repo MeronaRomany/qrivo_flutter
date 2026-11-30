@@ -1,0 +1,44 @@
+{
+  "create_qr": {
+    "app_bar_title": "مُنشئ QR",
+    "headline": "أنشئ رمز QR الخاص بك",
+    "subtitle": "حوّل أي نص أو رابط إلى رمز QR في ثوانٍ",
+    "enter_content": "أدخل المحتوى",
+    "hint_text": "اكتب النص هنا...",
+    "hint_url": "اكتب الرابط هنا...",
+    "generate_button": "إنشاء رمز QR",
+    "type_text": "نص",
+    "type_url": "رابط",
+    "errors": {
+      "empty": "من فضلك أدخل نصاً",
+      "invalid_url": "من فضلك أدخل رابطاً صحيحاً",
+      "invalid_text": "من فضلك أدخل نصاً صحيحاً"
+    }
+  },
+  "display_qr": {
+    "app_bar_title": "رمز QR الخاص بك",
+    "save_button": "حفظ رمز QR",
+    "share_button": "مشاركة رمز QR"
+  },
+  "save_dialog": {
+    "title": "حفظ رمز QR",
+    "hint": "أدخل عنواناً",
+    "cancel": "إلغاء",
+    "save": "حفظ"
+  },
+  "history": {
+    "app_bar_title": "رموز QR المحفوظة",
+    "search_hint": "بحث...",
+    "empty": "لا توجد رموز QR محفوظة",
+    "no_results": "لا توجد نتائج",
+    "error_default": "حدث خطأ ما"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "language": "اللغة",
+    "theming": "المظهر",
+    "choose_language": "اختر اللغة",
+    "arabic": "العربية",
+    "english": "English"
+  }
+}
